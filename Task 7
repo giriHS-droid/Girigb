@@ -1,0 +1,97 @@
+#Task 1
+"""
+def i (num):
+
+    if num%2==0 :
+        return "even"
+
+    else:
+        return "odd"
+
+num = int(input("Enter your number  :  "))
+
+result = i(num)
+
+print("This number is a :", result)
+
+"""
+
+#Task 2
+"""
+def a(num1,num2):
+    if num1>num2 :
+        print("Number one is greater")
+    else:
+        print("Number two is greater")
+num1 = int(input("Enter your Num1  : "))
+num2 = int(input("Enter your Num2   :  "))
+a(num1,num2)
+
+"""
+
+#Task 3
+"""
+def a (s) :
+    gb=1
+    while s>0:
+        gb*=s
+        s-=1
+    print("Factorial  :  ",gb)
+       
+s = int(input("Enter your Number  :  "))
+a(s)
+
+"""
+
+#Task 4
+"""
+def a(f):
+    sum=0
+    for i in f :
+        sum+=i
+    print("The sum   : " ,sum)
+f = [1,4,7,9,12,46,89,67]
+a(f)
+
+"""
+
+#Task 5
+"""
+def a(g):
+    c=0
+    for i in g :
+        if i=="a":
+            c+=1
+        elif i=="e":
+            c+=1
+        elif i=="i":
+            c+=1
+        elif i=="o":
+            c+=1
+        elif i=="u":
+            c+=1
+    print("Count of the vowel in string  :   "  ,c)
+
+g=str(input("Enter your string   :  "))
+
+a(g)
+
+"""
+#Task 6
+
+def a(h):
+    if h[::-1]:
+        print("Its is reverse string")
+    else :
+        print("Its not a reverse string")
+    
+h= str(input("Enter your String  :  "))
+a(h)
+
+
+    
+
+
+
+
+
